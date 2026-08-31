@@ -32,4 +32,15 @@ function pesquisa(string $nome)
     return false;
 }
 
+function rotinaMatinal() {
+    $grafo = [
+        "Acordar" => ["Praticar exercício", "Escovar os dentes", "Embrulhar o lanche"],
+        "Praticar exercício" => ["Tomar banho"],
+        "Escovar os dentes" => ["Tomar café da manhã"],
+        "Tomar banho" => ["Trocar de roupa"]
+    ];
+
+
+}
+
 pesquisa("Daniel");

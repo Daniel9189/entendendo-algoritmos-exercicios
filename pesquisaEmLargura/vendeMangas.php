@@ -2,5 +2,5 @@
 
 
 function vendeMangas(string $nome) {
-    return $nome[-1] =='k';
+    return $nome[-1] =='l';
 }
